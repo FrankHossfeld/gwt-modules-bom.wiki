@@ -1,1 +1,1 @@
-Welcome to the gwt-modules wiki!
+Follow the links to see which modules are referenced by the BOM:
